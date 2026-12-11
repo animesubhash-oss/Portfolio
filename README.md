@@ -2,7 +2,7 @@
 
 Personal portfolio of **Subhash Vasta**, an aspiring AI/ML engineer and BSc IT student from Mumbai, India. It showcases my work on grounded Generative AI systems, Python APIs and Data Science foundations.
 
-**Live site:** `https://<your-username>.github.io/<repo-name>/` *(update after deploying)*
+**Live site:** `https://animesubhash-oss.github.io/Portfolio/` *(update after deploying)*
 
 ---
 
@@ -29,7 +29,7 @@ Personal portfolio of **Subhash Vasta**, an aspiring AI/ML engineer and BSc IT s
 No installation needed.
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
+git clone https://github.com/animesubhash-oss/Portfolio.git
 cd <repo-name>
 ```
 
