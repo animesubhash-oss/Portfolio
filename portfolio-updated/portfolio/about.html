@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Subhash Vasta</title>
+  <meta name="description" content="About Subhash Vasta: BSc IT student in Mumbai focused on Python, Data Science, Machine Learning fundamentals and grounded Generative AI.">
+  <meta name="theme-color" content="#070B14">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <noscript><link rel="stylesheet" href="css/noscript.css"></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page">
+
+    <header class="site-header container">
+      <div class="site-header__bar">
+        <a href="index.html" class="brand" aria-label="Subhash Vasta — home">
+          <span class="brand__mark" aria-hidden="true">SV</span>
+          <span class="brand__name">Subhash Vasta</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html" aria-current="page">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="site-header__actions">
+          <a href="assets/resume/Subhash_Vasta_Resume.pdf" download="Subhash_Vasta_Resume.pdf" rel="noopener" aria-label="Download Subhash Vasta’s resume (PDF)" class="btn btn--primary btn--small only-sm">
+            <span class="material-symbols-outlined icon-sm" aria-hidden="true">description</span>
+            <span>Resume</span>
+          </a>
+          <button type="button" class="menu-toggle" data-menu-toggle aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile" hidden>
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main" class="site-main container">
+
+      <!-- Introduction -->
+      <section class="hero hero--90" aria-labelledby="about-title">
+        <div class="hero__body">
+          <span class="eyebrow">ABOUT // INTRODUCTION</span>
+          <h1 id="about-title" class="hero__title hero__title--about font-display">Hi, I’m Subhash Vasta.</h1>
+          <p class="hero__sub">Aspiring AI/ML Engineer · Mumbai, Maharashtra, India</p>
+          <p class="hero__lead">
+            I am a BSc Information Technology undergraduate at Pune Vidyarthi Griha’s College of Science &amp; Technology. My focus is on Python development, Data Science, Machine Learning fundamentals, and grounded Generative AI systems that solve practical, human-centered problems.
+          </p>
+          <div class="btn-row">
+            <a href="projects.html" class="btn btn--primary">Next: Projects &amp; Credentials →</a>
+            <a href="https://github.com/animesubhash-oss" target="_blank" rel="noopener noreferrer" data-social="github" aria-label="Subhash on GitHub (opens in a new tab)" class="btn btn--ghost">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="portrait portrait--sm">
+          <div class="portrait__backing" aria-hidden="true"></div>
+          <div class="portrait__frame">
+            <div class="portrait__inner">
+              <picture class="portrait__picture">
+                <source srcset="assets/images/profile/profile.webp" type="image/webp">
+                <img class="portrait__img" src="assets/images/profile/profile.jpg" alt="Portrait of Subhash Vasta" width="800" height="800" fetchpriority="high">
+              </picture>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Drive + education -->
+      <section class="row row--md" aria-label="Approach and education">
+        <article class="card">
+          <span class="eyebrow eyebrow--emerald">WHAT DRIVES ME</span>
+          <h2 class="card__title font-headline">Practical Learning &amp; Problem Solving</h2>
+          <p class="card__text">
+            I prefer building real, verifiable workflows over chasing buzzwords—whether that means structuring Python APIs with FastAPI, querying data with SQL and Pandas, or engineering grounded prompts with the Google Gemini API.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card__head">
+            <span class="eyebrow">EDUCATION</span>
+            <span class="pill pill--violet pill--status">Pursuing</span>
+          </div>
+          <h2 class="card__title font-headline">BSc Information Technology</h2>
+          <p class="card__text">
+            Pune Vidyarthi Griha’s College of Science &amp; Technology, Mumbai · Expected graduation 2027 (to confirm).
+          </p>
+        </article>
+      </section>
+
+      <!-- Skills -->
+      <section class="skills" data-skills aria-labelledby="skills-title">
+        <div class="skills__head">
+          <div>
+            <span class="eyebrow eyebrow--emerald">TECHNICAL FOUNDATION</span>
+            <h2 id="skills-title" class="skills__title font-headline">Applied vs. Currently Learning</h2>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter skills">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="applied" aria-pressed="false">Applied</button>
+            <button type="button" class="filter-btn" data-filter="learning" aria-pressed="false">Learning</button>
+          </div>
+        </div>
+
+        <ul class="chip-list">
+          <li class="chip chip--applied" data-level="applied">Python</li>
+          <li class="chip chip--applied" data-level="applied">Pandas</li>
+          <li class="chip chip--applied" data-level="applied">SQL</li>
+          <li class="chip chip--applied" data-level="applied">Google Gemini API</li>
+          <li class="chip chip--applied" data-level="applied">Prompt Engineering</li>
+          <li class="chip chip--applied" data-level="applied">FastAPI</li>
+          <li class="chip chip--applied" data-level="applied">HTML / CSS / JS</li>
+          <li class="chip chip--applied" data-level="applied">Git &amp; GitHub</li>
+          <li class="chip chip--learning" data-level="learning">NumPy (Learning)</li>
+          <li class="chip chip--learning" data-level="learning">Scikit-learn (Learning)</li>
+          <li class="chip chip--learning" data-level="learning">Matplotlib &amp; Seaborn</li>
+          <li class="chip chip--learning" data-level="learning">Jupyter &amp; MySQL</li>
+        </ul>
+      </section>
+
+      <footer class="page-footer">
+        <a href="index.html" class="btn btn--tiny">← Home</a>
+        <a href="projects.html" class="btn btn--primary">Projects &amp; Credentials →</a>
+      </footer>
+
+    </main>
+
+    <p class="site-credit">© 2026 Subhash Vasta · Mumbai, India</p>
+  </div>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/skills-filter.js" defer></script>
+</body>
+</html>

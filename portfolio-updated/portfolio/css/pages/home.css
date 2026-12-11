@@ -1,0 +1,341 @@
+/* ==========================================================================
+   pages/home.css — cover curtain, AI pipeline, SakshamAI showcase, journey
+   ========================================================================== */
+
+/* ---- Cover curtain ----------------------------------------------------- */
+
+.cover {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 24px;
+  overflow: hidden;
+  background-color: var(--void);
+  background-image:
+    radial-gradient(circle at 20% 20%, rgb(16 185 129 / 0.16), transparent 45%),
+    radial-gradient(circle at 80% 30%, rgb(167 139 250 / 0.16), transparent 45%),
+    linear-gradient(to right, rgb(167 139 250 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(16 185 129 / 0.06) 1px, transparent 1px);
+  background-size: auto, auto, 36px 36px, 36px 36px;
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out, visibility 0s 0s;
+}
+
+.cover.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-16px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out, visibility 0s 0.7s;
+}
+
+.cover__frame {
+  position: absolute;
+  inset: 16px;
+  border: 1px solid color-mix(in srgb, var(--edge) 40%, transparent);
+  border-radius: var(--radius-md);
+  pointer-events: none;
+}
+@media (min-width: 640px) {
+  .cover__frame { inset: 32px; }
+}
+
+.cover__mark {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1;
+}
+.cover__mark--tl { top: -8px;    left: -8px;  color: color-mix(in srgb, var(--emerald) 80%, transparent); }
+.cover__mark--tr { top: -8px;    right: -8px; color: color-mix(in srgb, var(--violet) 80%, transparent); }
+.cover__mark--bl { bottom: -8px; left: -8px;  color: color-mix(in srgb, var(--amber) 80%, transparent); }
+.cover__mark--br { bottom: -8px; right: -8px; color: color-mix(in srgb, var(--emerald) 80%, transparent); }
+
+.cover__edition {
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--mist) 60%, transparent);
+}
+
+.cover__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 36rem;
+  text-align: center;
+}
+
+.cover__orbit {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.cover__orbit svg {
+  width: 320px;
+  height: 320px;
+  opacity: 0.55;
+}
+@media (min-width: 640px) {
+  .cover__orbit svg { width: 384px; height: 384px; }
+}
+
+.orbit-ring    { fill: none; stroke: var(--edge); stroke-width: 1.5; stroke-dasharray: 16 10 4 10; }
+.orbit-square  { fill: rgb(15 23 42 / 0.35); stroke: var(--emerald); stroke-opacity: 0.35; stroke-width: 1.5; }
+.orbit-diamond { fill: none; stroke: var(--violet); stroke-opacity: 0.4; stroke-width: 1.5; }
+.orbit-dot--emerald { fill: var(--emerald); }
+.orbit-dot--violet  { fill: var(--violet); }
+.orbit-dot--amber   { fill: var(--amber); }
+
+.cover__logo {
+  width: 64px;
+  height: 64px;
+  padding: 2px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(to bottom right, var(--emerald), var(--violet));
+  box-shadow: var(--shadow-lg);
+}
+.cover__logo-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-sm);
+  background: var(--void);
+  color: var(--emerald);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.5rem;
+}
+
+.cover__titles {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.cover__badge {
+  padding: 4px 12px;
+  border: 1px solid color-mix(in srgb, var(--violet) 40%, transparent);
+  border-radius: var(--radius-pill);
+  background: var(--glass);
+  color: var(--violet);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.cover__name {
+  font-size: 2.25rem;
+  line-height: 1.1;
+  color: var(--snow);
+}
+.cover__role {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--emerald);
+}
+@media (min-width: 640px) {
+  .cover__name { font-size: 3.75rem; }
+  .cover__role { font-size: 0.875rem; }
+}
+
+.cover__bar {
+  width: 192px;
+  height: 4px;
+  margin-top: 4px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--glass-inner);
+}
+.cover__bar-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, var(--emerald), var(--violet));
+}
+
+.cover__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+.cover__actions .btn {
+  padding: 10px 24px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: var(--radius-pill);
+}
+.cover__actions .btn--secondary {
+  padding-inline: 20px;
+  color: var(--mist);
+  font-weight: 500;
+}
+.cover__actions .btn--secondary:hover { color: var(--snow); }
+
+/* ---- AI pipeline visualizer -------------------------------------------- */
+
+.pipeline {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+  background: var(--glass-85);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-lg);
+}
+.pipeline__title { margin-top: 4px; font-size: 1.5rem; line-height: 1.25; }
+
+.pipeline__steps {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+}
+
+.stage-btn {
+  flex: 1;
+  padding: 16px;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-md);
+  background: var(--glass-inner);
+  text-align: left;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.stage-btn:hover { border-color: var(--violet); }
+.stage-btn[aria-pressed="true"] {
+  border-color: var(--emerald);
+  box-shadow: 0 0 0 1px var(--emerald);
+}
+.stage-btn__label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--mist);
+}
+.stage-btn[aria-pressed="true"] .stage-btn__label { color: var(--emerald); }
+.stage-btn__title {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.pipeline__detail {
+  padding: 16px;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-md);
+  background: var(--void);
+  color: var(--mist);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+@media (min-width: 640px) {
+  .pipeline { padding: 32px; }
+  .pipeline__detail { font-size: 0.875rem; }
+}
+@media (min-width: 768px) {
+  .pipeline__steps { flex-direction: row; }
+}
+
+/* ---- SakshamAI showcase ------------------------------------------------ */
+
+.showcase {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 32px;
+  padding: 24px;
+  background: var(--glass-90);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-lg);
+}
+.showcase__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+.showcase__intro { display: flex; flex-direction: column; gap: 8px; }
+.showcase__stack { font-size: 0.75rem; color: var(--mist); }
+.showcase__title { font-size: 1.875rem; line-height: 1.2; }
+.showcase__quote { font-size: 0.875rem; font-style: italic; color: var(--emerald); }
+.showcase__text  { margin-top: 4px; font-size: 0.875rem; color: var(--mist); line-height: 1.625; }
+
+.showcase__visual {
+  width: 100%;
+  flex-shrink: 0;
+  padding: 8px;
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-md);
+  background: var(--glass-inner);
+}
+.showcase__img {
+  width: 100%;
+  height: 240px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  background: var(--glass);
+}
+
+@media (min-width: 640px) {
+  .showcase { padding: 32px; }
+  .showcase__title { font-size: 2.25rem; }
+  .showcase__text  { font-size: 1rem; }
+  .showcase__quote { font-size: 1rem; }
+}
+@media (min-width: 1024px) {
+  .showcase { flex-direction: row; }
+  .showcase__visual { width: 320px; }
+  .showcase__img { height: 100%; min-height: 240px; }
+}
+
+/* ---- Contact call-to-action footer ------------------------------------- */
+
+.cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px;
+  background: var(--glass);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-lg);
+}
+.cta__title { font-size: 1.5rem; }
+.cta__meta {
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--mist);
+}
+.cta__links { display: flex; flex-wrap: wrap; gap: 12px; }
+
+@media (min-width: 640px) {
+  .cta { flex-direction: row; align-items: center; padding: 32px; }
+}

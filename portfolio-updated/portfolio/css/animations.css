@@ -1,0 +1,49 @@
+/* ==========================================================================
+   animations.css — keyframes + animation classes (used by the home cover)
+   ========================================================================== */
+
+@keyframes coverFadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes coverBar {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes spinReverse {
+  from { transform: rotate(360deg); }
+  to   { transform: rotate(0deg); }
+}
+
+.anim-fade-up-1 { animation: coverFadeUp 0.55s cubic-bezier(0.2, 0, 0, 1) forwards; }
+.anim-fade-up-2 { opacity: 0; animation: coverFadeUp 0.55s cubic-bezier(0.2, 0, 0, 1) 0.15s forwards; }
+.anim-fade-up-3 { opacity: 0; animation: coverFadeUp 0.55s cubic-bezier(0.2, 0, 0, 1) 0.3s forwards; }
+
+.anim-progress {
+  transform-origin: left;
+  animation: coverBar 1.3s cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+.anim-spin         { transform-box: fill-box; transform-origin: center; animation: spinSlow 24s linear infinite; }
+.anim-spin-reverse { transform-box: fill-box; transform-origin: center; animation: spinReverse 18s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .anim-fade-up-1,
+  .anim-fade-up-2,
+  .anim-fade-up-3,
+  .anim-progress,
+  .anim-spin,
+  .anim-spin-reverse {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

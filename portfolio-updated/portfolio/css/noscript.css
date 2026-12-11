@@ -1,0 +1,6 @@
+/* Loaded only when JavaScript is disabled (via <noscript>) */
+.cover { display: none !important; }
+
+@media (max-width: 767px) {
+  .mobile-nav[hidden] { display: flex !important; }
+}

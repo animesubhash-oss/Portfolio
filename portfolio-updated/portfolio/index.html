@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subhash Vasta | Aspiring AI/ML Engineer</title>
+  <meta name="description" content="Portfolio of Subhash Vasta, an aspiring AI/ML engineer from Mumbai building grounded Generative AI systems, Python APIs and Data Science foundations.">
+  <meta name="theme-color" content="#070B14">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+  <link rel="stylesheet" href="css/gallery.css">
+  <noscript><link rel="stylesheet" href="css/noscript.css"></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Welcome cover (shown once per session) -->
+  <div id="cover" class="cover" role="dialog" aria-modal="true" aria-label="Welcome">
+    <div class="cover__frame" aria-hidden="true">
+      <span class="cover__mark cover__mark--tl">+</span>
+      <span class="cover__mark cover__mark--tr">+</span>
+      <span class="cover__mark cover__mark--bl">+</span>
+      <span class="cover__mark cover__mark--br">+</span>
+      <span class="cover__edition">Edition 01 // Mumbai</span>
+    </div>
+
+    <div class="cover__content">
+      <div class="cover__orbit" aria-hidden="true">
+        <svg viewBox="0 0 360 360" focusable="false">
+          <circle class="orbit-ring anim-spin" cx="180" cy="180" r="164"></circle>
+          <rect class="orbit-square anim-spin" x="64" y="64" width="232" height="232" rx="36"></rect>
+          <rect class="orbit-diamond anim-spin-reverse" x="92" y="92" width="176" height="176" rx="24" transform="rotate(45 180 180)"></rect>
+          <g class="anim-spin-reverse">
+            <circle class="orbit-dot--emerald" cx="180" cy="16" r="4"></circle>
+            <circle class="orbit-dot--violet" cx="344" cy="180" r="3.5"></circle>
+            <circle class="orbit-dot--amber" cx="180" cy="344" r="4"></circle>
+            <circle class="orbit-dot--emerald" cx="16" cy="180" r="3.5"></circle>
+          </g>
+        </svg>
+      </div>
+
+      <div class="cover__logo anim-fade-up-1" aria-hidden="true">
+        <div class="cover__logo-inner">SV</div>
+      </div>
+
+      <div class="cover__titles anim-fade-up-2">
+        <span class="cover__badge">Welcome to My Portfolio</span>
+        <p class="cover__name font-display">Subhash Vasta</p>
+        <p class="cover__role">Aspiring AI/ML Engineer · Python &amp; Data Science</p>
+      </div>
+
+      <div class="cover__bar anim-fade-up-3" aria-hidden="true">
+        <div class="cover__bar-fill anim-progress"></div>
+      </div>
+
+      <div class="cover__actions anim-fade-up-3">
+        <a href="about.html" class="btn btn--primary">Enter Portfolio →</a>
+        <button type="button" class="btn btn--secondary" data-cover-dismiss>Preview Home</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page">
+
+    <!-- Header -->
+    <header class="site-header container">
+      <div class="site-header__bar">
+        <a href="index.html" class="brand" aria-label="Subhash Vasta — home">
+          <span class="brand__mark" aria-hidden="true">SV</span>
+          <span class="brand__name">Subhash Vasta</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="site-header__actions">
+          <button type="button" class="btn btn--secondary btn--small btn--mono only-sm" data-cover-replay>
+            <span class="material-symbols-outlined icon-sm" aria-hidden="true">play_arrow</span>
+            <span>Replay Cover</span>
+          </button>
+          <a href="assets/resume/Subhash_Vasta_Resume.pdf" download="Subhash_Vasta_Resume.pdf" rel="noopener" aria-label="Download Subhash Vasta’s resume (PDF)" class="btn btn--primary btn--small only-sm">
+            <span class="material-symbols-outlined icon-sm" aria-hidden="true">description</span>
+            <span>Resume</span>
+          </a>
+          <button type="button" class="menu-toggle" data-menu-toggle aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile" hidden>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main" class="site-main container">
+
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__body">
+          <div class="pill-row">
+            <span class="pill pill--emerald">Aspiring AI/ML Engineer</span>
+            <span class="pill">Mumbai, India · BSc-IT</span>
+          </div>
+
+          <h1 id="hero-title" class="hero__title font-display">Subhash Vasta</h1>
+
+          <p class="hero__lead">
+            Building grounded Generative AI systems, Python APIs, and Data Science foundations—focused on clarity, reliability, and real-world impact.
+          </p>
+
+          <div class="btn-row">
+            <a href="#saksham" class="btn btn--primary">Explore SakshamAI ↓</a>
+            <a href="contact.html" class="btn btn--secondary">Contact Me</a>
+            <a href="https://github.com/animesubhash-oss" target="_blank" rel="noopener noreferrer" data-social="github" aria-label="Subhash on GitHub (opens in a new tab)" class="btn btn--ghost">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="portrait">
+          <div class="portrait__backing" aria-hidden="true"></div>
+          <div class="portrait__frame">
+            <div class="portrait__inner">
+              <picture class="portrait__picture">
+                <source srcset="assets/images/profile/profile.webp" type="image/webp">
+                <img class="portrait__img" src="assets/images/profile/profile.jpg" alt="Portrait of Subhash Vasta" width="800" height="800" fetchpriority="high">
+              </picture>
+            </div>
+          </div>
+          <span class="portrait__badge">Python · AI/ML</span>
+        </div>
+      </section>
+
+      <!-- Interactive AI pipeline -->
+      <section id="pipeline" class="pipeline" data-pipeline aria-labelledby="pipeline-title">
+        <div>
+          <span class="eyebrow">INTERACTIVE ARCHITECTURE // SAKSHAMAI CORE</span>
+          <h2 id="pipeline-title" class="pipeline__title font-headline">Click any stage to inspect the grounded AI pipeline</h2>
+        </div>
+
+        <div class="pipeline__steps">
+          <button type="button" class="stage-btn" aria-pressed="true"
+                  data-detail="[01 / INPUT] Learners upload educational documents so revision content stays anchored to their actual syllabus.">
+            <span class="stage-btn__label">01 / INPUT</span>
+            <span class="stage-btn__title">Study Material</span>
+          </button>
+          <button type="button" class="stage-btn" aria-pressed="false"
+                  data-detail="[02 / GROUNDING] Prompt engineering constrains outputs to the uploaded source text to reduce unsupported or hallucinated responses.">
+            <span class="stage-btn__label">02 / GROUNDING</span>
+            <span class="stage-btn__title">Prompt Engineering</span>
+          </button>
+          <button type="button" class="stage-btn" aria-pressed="false"
+                  data-detail="[03 / ENGINE] Python backend integration with Google Gemini API through the google-genai library.">
+            <span class="stage-btn__label">03 / ENGINE</span>
+            <span class="stage-btn__title">Gemini API (Python)</span>
+          </button>
+          <button type="button" class="stage-btn" aria-pressed="false"
+                  data-detail="[04 / OUTPUT] Generates simplified notes, quizzes, flashcards, and concise answers tailored for accessible learning.">
+            <span class="stage-btn__label">04 / OUTPUT</span>
+            <span class="stage-btn__title">Notes &amp; Quizzes</span>
+          </button>
+        </div>
+
+        <p class="pipeline__detail" data-pipeline-output aria-live="polite">[01 / INPUT] Learners upload educational documents so revision content stays anchored to their actual syllabus.</p>
+      </section>
+
+      <!-- SakshamAI showcase -->
+      <section id="saksham" class="showcase" aria-labelledby="saksham-title">
+        <div class="showcase__body">
+          <div class="showcase__intro">
+            <div class="pill-row">
+              <span class="pill pill--violet">TEAM PROJECT</span>
+              <span class="showcase__stack font-mono">Python · google-genai</span>
+            </div>
+            <h2 id="saksham-title" class="showcase__title font-display">SakshamAI</h2>
+            <p class="showcase__quote">“Learning should adapt to the learner, not the other way around.”</p>
+            <p class="showcase__text">
+              An AI-powered assistive learning platform helping differently-abled students understand and revise educational materials. I worked on the Gemini AI core using Python and <code>google-genai</code> to generate simplified notes, quizzes, flashcards, and concise answers while reducing hallucinations.
+            </p>
+          </div>
+
+          <div class="btn-row">
+            <a href="projects.html" class="btn btn--secondary">Read the case study</a>
+            <a href="https://github.com/animesubhash-oss/SakshamAI" target="_blank" rel="noopener noreferrer" class="btn btn--light">View on GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="gallery showcase__visual" data-gallery>
+          <a class="gallery__cover" href="assets/images/projects/sakshamai-1.webp" data-caption="Ask SakshamAI: answers grounded in the uploaded study material" data-alt="SakshamAI chat explaining inheritance from an uploaded .NET PDF" aria-label="Open SakshamAI screenshot gallery, 5 images">
+            <img src="assets/images/projects/sakshamai-1.webp" alt="SakshamAI chat explaining inheritance from an uploaded .NET PDF" width="1600" height="900" loading="lazy" decoding="async">
+            <span class="gallery__count">View 5 screenshots</span>
+          </a>
+          <a href="assets/images/projects/sakshamai-2.webp" data-caption="Smart notes: uploaded material turned into revision notes" data-alt="Revision notes on human habitats with headings and bullet points" hidden></a>
+          <a href="assets/images/projects/sakshamai-3.webp" data-caption="Practice quiz: multiple-choice questions to check understanding" data-alt="Practice quiz with two multiple-choice questions about robotics" hidden></a>
+          <a href="assets/images/projects/sakshamai-4.webp" data-caption="Flashcards: question side" data-alt="Flashcard asking what an assembly is in C#" hidden></a>
+          <a href="assets/images/projects/sakshamai-5.webp" data-caption="Flashcards: answer side" data-alt="Flipped flashcard showing the definition of a .NET assembly" hidden></a>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="skills" data-skills aria-labelledby="skills-title">
+        <div class="skills__head">
+          <div>
+            <span class="eyebrow eyebrow--emerald">TECHNICAL MATRIX</span>
+            <h2 id="skills-title" class="skills__title font-headline">Applied vs. Currently Learning</h2>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter skills">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="applied" aria-pressed="false">Applied</button>
+            <button type="button" class="filter-btn" data-filter="learning" aria-pressed="false">Learning</button>
+          </div>
+        </div>
+
+        <ul class="chip-list">
+          <li class="chip chip--applied" data-level="applied">Python</li>
+          <li class="chip chip--applied" data-level="applied">Pandas</li>
+          <li class="chip chip--applied" data-level="applied">SQL</li>
+          <li class="chip chip--applied" data-level="applied">Google Gemini API</li>
+          <li class="chip chip--applied" data-level="applied">Prompt Engineering</li>
+          <li class="chip chip--applied" data-level="applied">FastAPI</li>
+          <li class="chip chip--applied" data-level="applied">HTML / CSS / JS</li>
+          <li class="chip chip--applied" data-level="applied">Git &amp; GitHub</li>
+          <li class="chip chip--learning" data-level="learning">NumPy (Learning)</li>
+          <li class="chip chip--learning" data-level="learning">Scikit-learn (Learning)</li>
+          <li class="chip chip--learning" data-level="learning">Matplotlib &amp; Seaborn</li>
+          <li class="chip chip--learning" data-level="learning">Jupyter &amp; MySQL</li>
+        </ul>
+      </section>
+
+      <!-- Journey -->
+      <section id="journey" class="row row--md" aria-label="Experience and education">
+        <article class="card">
+          <div class="card__head">
+            <span class="eyebrow eyebrow--amber">INTERNSHIP</span>
+            <span class="pill pill--amber pill--status">Ongoing · Dec 2026</span>
+          </div>
+          <h2 class="card__title font-headline">Data Science Intern — NetTech India</h2>
+          <p class="card__text">
+            Induction completed 7 Dec 2026. Space reserved for verified hands-on projects and deliverables as completed.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card__head">
+            <span class="eyebrow">EDUCATION</span>
+            <span class="pill pill--violet pill--status">Pursuing</span>
+          </div>
+          <h2 class="card__title font-headline">BSc Information Technology</h2>
+          <p class="card__text">
+            Pune Vidyarthi Griha’s College of Science &amp; Technology · Expected 2027 (to confirm).
+          </p>
+        </article>
+      </section>
+
+      <!-- Contact call-to-action -->
+      <section id="contact" class="cta" aria-labelledby="cta-title">
+        <div>
+          <h2 id="cta-title" class="cta__title font-headline">Ready to collaborate</h2>
+          <p class="cta__meta"><a href="mailto:subhashvasta8@gmail.com" data-social="email">subhashvasta8@gmail.com</a> · Mumbai, Maharashtra, India</p>
+        </div>
+        <div class="cta__links">
+          <a href="contact.html" class="btn btn--primary">Get in touch</a>
+          <a href="assets/resume/Subhash_Vasta_Resume.pdf" download="Subhash_Vasta_Resume.pdf" rel="noopener" aria-label="Download Subhash Vasta’s resume (PDF)" class="btn btn--secondary btn--outline-emerald">Download Resume</a>
+          <a href="https://github.com/animesubhash-oss" target="_blank" rel="noopener noreferrer" data-social="github" aria-label="Subhash on GitHub (opens in a new tab)" class="btn btn--secondary btn--outline-emerald">GitHub</a>
+          <a href="https://www.linkedin.com/in/subhash-vasta-270b00324" target="_blank" rel="noopener noreferrer" data-social="linkedin" aria-label="Subhash on LinkedIn (opens in a new tab)" class="btn btn--secondary btn--outline-emerald">LinkedIn</a>
+        </div>
+      </section>
+
+    </main>
+
+    <p class="site-credit">© 2026 Subhash Vasta · Mumbai, India</p>
+  </div>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/cover.js" defer></script>
+  <script src="js/pipeline.js" defer></script>
+  <script src="js/skills-filter.js" defer></script>
+</body>
+</html>

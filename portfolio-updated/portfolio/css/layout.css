@@ -1,0 +1,208 @@
+/* ==========================================================================
+   layout.css — page shell, header/navigation, footer, section rows
+   ========================================================================== */
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Page wrapper with the soft emerald / violet glow */
+.page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgb(16 185 129 / 0.14), transparent 45%),
+    radial-gradient(circle at 80% 30%, rgb(167 139 250 / 0.14), transparent 45%);
+}
+
+.site-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-block: 40px;
+}
+
+/* ---- Header ------------------------------------------------------------ */
+
+.site-header {
+  position: sticky;
+  top: 16px;
+  z-index: 30;
+  margin-top: 16px;
+}
+
+.site-header__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 20px;
+  background: var(--glass-90);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand__mark {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: var(--emerald);
+  color: var(--void);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+.brand__name {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: -0.015em;
+}
+
+.site-nav {
+  display: none;
+  align-items: center;
+  gap: 24px;
+  font-size: 0.875rem;
+  color: var(--mist);
+}
+
+.site-nav a { transition: color 0.15s; }
+.site-nav a:hover { color: var(--emerald); }
+.site-nav a[aria-current="page"] { color: var(--emerald); font-weight: 600; }
+
+.site-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Desktop-only items */
+.only-sm { display: none !important; }
+
+.menu-toggle {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-sm);
+  background: var(--glass-inner);
+  color: var(--snow);
+  padding: 0;
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 16px;
+  background: var(--glass);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  color: var(--mist);
+}
+.mobile-nav a { padding-block: 6px; }
+.mobile-nav a:hover { color: var(--emerald); }
+.mobile-nav a[aria-current="page"] { color: var(--emerald); }
+
+@media (min-width: 640px) {
+  .only-sm { display: inline-flex !important; }
+}
+
+@media (min-width: 768px) {
+  .site-nav { display: flex; }
+  .menu-toggle,
+  .mobile-nav { display: none !important; }
+}
+
+/* ---- Page banner (inner pages) ---------------------------------------- */
+
+.page-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--edge);
+}
+
+.page-banner__title {
+  margin-top: 8px;
+  font-size: 1.875rem;
+  line-height: 1.15;
+}
+
+.page-banner__back { align-self: flex-start; }
+
+@media (min-width: 640px) {
+  .page-banner__title { font-size: 3rem; }
+}
+
+@media (min-width: 768px) {
+  .page-banner {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+  .page-banner__back { align-self: auto; }
+}
+
+/* ---- Row of cards ------------------------------------------------------ */
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.row > * { flex: 1; }
+
+@media (min-width: 768px) {
+  .row--md { flex-direction: row; }
+}
+@media (min-width: 1024px) {
+  .row--lg { flex-direction: row; }
+}
+
+/* ---- Footer ------------------------------------------------------------ */
+
+.page-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px;
+  background: var(--glass);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-lg);
+}
+
+.site-credit {
+  padding-block: 0 32px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: color-mix(in srgb, var(--mist) 60%, transparent);
+}

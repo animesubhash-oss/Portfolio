@@ -1,0 +1,84 @@
+/* ==========================================================================
+   pages/contact.css — contact details card + message form
+   ========================================================================== */
+
+.contact-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 32px;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  padding: 24px;
+  background: var(--glass-90);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-lg);
+}
+
+.contact-card__intro { display: flex; flex-direction: column; gap: 12px; }
+.contact-card__title { font-size: 1.5rem; }
+
+.info-list { display: flex; flex-direction: column; gap: 12px; font-size: 0.875rem; }
+
+.info-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-md);
+  background: var(--glass-inner);
+}
+.info-row__value { font-family: var(--font-mono); font-size: 0.75rem; color: var(--snow); overflow-wrap: anywhere; }
+.info-row__value--plain { font-family: var(--font-body); font-size: 0.875rem; color: var(--mist); }
+
+.contact-card__links { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 8px; }
+.contact-card__links .btn { flex: 1; padding: 10px 16px; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; }
+
+.contact-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px;
+  background: var(--glass-90);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-lg);
+}
+.contact-form__title { margin-top: 4px; font-size: 1.5rem; }
+
+.contact-form__fields { display: flex; flex-direction: column; gap: 16px; }
+.contact-form__split  { display: flex; flex-direction: column; gap: 16px; }
+
+.contact-form__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 4px;
+}
+.contact-form__status {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--emerald);
+}
+
+@media (min-width: 640px) {
+  .contact-card,
+  .contact-form { padding: 32px; }
+  .contact-form__split { flex-direction: row; }
+}
+
+@media (min-width: 1024px) {
+  .contact-stage { flex-direction: row; }
+  .contact-card { width: 384px; flex-shrink: 0; }
+}
+a.info-row__value:hover { color: var(--emerald); }

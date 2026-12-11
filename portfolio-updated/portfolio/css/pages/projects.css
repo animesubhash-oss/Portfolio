@@ -1,0 +1,53 @@
+/* ==========================================================================
+   pages/projects.css — SakshamAI case study, internship/education, slots
+   ========================================================================== */
+
+.case {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+  background: var(--glass-90);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-lg);
+}
+
+.case__head {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+.case__tags  { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.case__stack { font-family: var(--font-mono); font-size: 0.75rem; color: var(--mist); }
+.case__title { margin-top: 8px; font-size: 1.875rem; }
+.case__quote { margin-top: 4px; font-size: 0.875rem; font-style: italic; color: var(--emerald); }
+.case__cta   { align-self: flex-start; }
+
+.case__cols {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.case__cols > * { flex: 1; }
+
+.experience {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.experience > * { flex: 1; }
+.experience__education { width: 100%; }
+
+@media (min-width: 640px) {
+  .case { padding: 32px; }
+  .case__quote { font-size: 1rem; }
+}
+@media (min-width: 768px) {
+  .case__cols { flex-direction: row; }
+}
+@media (min-width: 1024px) {
+  .case__head { flex-direction: row; align-items: center; }
+  .experience { flex-direction: row; }
+  .experience__education { width: 384px; flex: none; }
+}
